@@ -22,11 +22,9 @@ Intelligence Studio uses YouTube API Services.
 By using Intelligence Studio, you agree to be bound
 by the YouTube Terms of Service.
 
-YouTube Terms of Service:
-https://www.youtube.com/t/terms
+[YouTube Terms of Service](https://www.youtube.com/t/terms)
 
-YouTube API Services Terms of Service:
-https://developers.google.com/youtube/terms/api-services-terms-of-service
+[YouTube API Services Terms of Service](https://developers.google.com/youtube/terms/api-services-terms-of-service)
 
 ## 3. Research Data
 
@@ -52,9 +50,7 @@ with applicable platform terms and policies.
 ## 5. External Research Sources
 
 Optional Wikipedia lookup is subject to the
-Wikimedia Terms of Use:
-
-https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+[Wikimedia Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use).
 
 Google Trends and Reddit integrations are
 currently disabled.

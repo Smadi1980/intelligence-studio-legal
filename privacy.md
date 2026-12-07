@@ -24,11 +24,11 @@ Your browser requests thumbnails directly from YouTube's image servers. These se
 
 External links open the original service.
 
-Google Privacy Policy:
-https://www.google.com/policies/privacy
+You must agree to the Privacy Policy before using the app's research features.
 
-Google Account Permissions:
-https://myaccount.google.com/permissions
+[Google Privacy Policy](https://www.google.com/policies/privacy)
+
+[Google Account Permissions](https://myaccount.google.com/permissions)
 
 ## 3. Local Storage and Security
 
